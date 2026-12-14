@@ -1,0 +1,9 @@
+WEB SCRAPING REPORT
+============================================================
+Website: https://example.com/
+Data Type: Headlines
+Total Items: 0
+============================================================
+
+No matching data found on this page.
+Try another extraction option.

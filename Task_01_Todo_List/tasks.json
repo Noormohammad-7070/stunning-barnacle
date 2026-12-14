@@ -1,0 +1,14 @@
+[
+    {
+        "description": "wake up in the morning",
+        "completed": true
+    },
+    {
+        "description": "Drink the water",
+        "completed": true
+    },
+    {
+        "description": "Go to gym and make the work out",
+        "completed": false
+    }
+]
