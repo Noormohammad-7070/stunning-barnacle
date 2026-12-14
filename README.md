@@ -49,6 +49,11 @@ Features:
 - Guess history
 - Restart game
 - Input validation
+- View and hide the secret number
+- Beginner-friendly learning mode
+- Automatic possible range tracking
+- Automatic secret number hiding on game reset
+- Independent and assisted guessing modes
 
 ### Task 03 - FileMaster (Basic File Handling)
 
